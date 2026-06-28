@@ -1,0 +1,72 @@
+
+    .filter-pills {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .filter-pill {
+      padding: 8px 18px;
+      border-radius: 20px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      font-size: 14px;
+      border: 1.5px solid #E2E8F0;
+      background: #fff;
+      color: #64748B;
+      cursor: none;
+      transition: all 0.3s;
+    }
+    .filter-pill.active {
+      background: var(--rich-dark);
+      color: #fff;
+      border-color: var(--rich-dark);
+    }
+    .action-eye-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background: rgba(59,130,246,0.1);
+      color: #3B82F6;
+      border: none;
+      cursor: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s;
+    }
+    .action-eye-btn:hover {
+      background: #3B82F6;
+      color: #fff;
+    }
+    
+    /* Modal details list */
+    .modal-items-table {
+      width: 100%;
+      margin: 16px 0;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    .modal-items-table th {
+      background: #F8F5F2;
+      padding: 8px 12px;
+      text-align: left;
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+    }
+    .modal-items-table td {
+      padding: 8px 12px;
+      border-bottom: 1px dashed #E2E8F0;
+    }
+    
+    .contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .contact-link:hover {
+      text-decoration: underline;
+    }
+  

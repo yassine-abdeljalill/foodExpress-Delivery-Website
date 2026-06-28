@@ -1,0 +1,255 @@
+
+    .cover-banner {
+      height: 380px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+      color: #fff;
+      padding-bottom: 40px;
+    }
+    .cover-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 1;
+    }
+    .cover-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(13,13,13,0.95), rgba(13,13,13,0.2));
+      z-index: 2;
+    }
+    .cover-content {
+      position: relative;
+      z-index: 3;
+      padding: 0 5%;
+      width: 100%;
+    }
+    .restaurant-detail-title {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 900;
+      font-size: 48px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .info-pills {
+      display: flex;
+      gap: 12px;
+    }
+    .info-pill {
+      background: var(--rich-dark);
+      color: #fff;
+      font-family: 'Oswald', sans-serif;
+      font-size: 13px;
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-weight: 600;
+    }
+    .cover-wave {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      z-index: 4;
+    }
+
+    /* Category Tabs */
+    .tabs-container {
+      background: #fff;
+      position: sticky;
+      top: 60px;
+      z-index: 100;
+      border-bottom: 1px solid #F1F5F9;
+      padding: 0 5%;
+      display: flex;
+      align-items: center;
+      height: 60px;
+    }
+    .tabs-wrapper {
+      position: relative;
+      display: flex;
+      gap: 32px;
+      height: 100%;
+      align-items: center;
+    }
+    .tab-btn {
+      background: none;
+      border: none;
+      font-family: 'Oswald', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      color: #64748B;
+      cursor: none;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      position: relative;
+      transition: color 0.3s;
+    }
+    .tab-btn.active {
+      color: var(--accent);
+      font-weight: 700;
+    }
+    /* Tab indicator slider */
+    .tab-indicator {
+      position: absolute;
+      bottom: 0;
+      height: 3px;
+      background: var(--accent);
+      transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    /* Layout */
+    .detail-layout {
+      background: var(--section-light);
+      padding: 40px 5%;
+      display: flex;
+      gap: 32px;
+      align-items: flex-start;
+    }
+    .product-grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .product-card {
+      background: #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      position: relative;
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    }
+    .product-img-wrap {
+      height: 180px;
+      overflow: hidden;
+    }
+    .product-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s;
+    }
+    .product-card:hover .product-img-wrap img {
+      transform: scale(1.08);
+    }
+    .product-body {
+      padding: 20px;
+    }
+    .product-name {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+    .product-price {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+    .product-card .heart-btn {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(255,255,255,0.9);
+      border: none;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #94A3B8;
+      cursor: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: all 0.3s;
+    }
+
+    /* Sticky Cart Right */
+    .sticky-cart-col {
+      width: 300px;
+      position: sticky;
+      top: 140px;
+      flex-shrink: 0;
+    }
+    .sticky-cart-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 4px 25px rgba(0,0,0,0.06);
+    }
+    .sticky-cart-title {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+      border-bottom: 1px solid #F1F5F9;
+      padding-bottom: 10px;
+    }
+    .cart-items-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-height: 240px;
+      overflow-y: auto;
+      margin-bottom: 16px;
+    }
+    .cart-item-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+    }
+    .cart-item-details {
+      display: flex;
+      flex-direction: column;
+    }
+    .cart-item-qty-name {
+      font-weight: 600;
+    }
+    .cart-total-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--accent);
+      border-top: 1px solid #F1F5F9;
+      padding-top: 12px;
+      margin-bottom: 20px;
+    }
+    .mobile-cart-fixed {
+      display: none;
+    }
+
+    @media (max-width: 768px) {
+      .detail-layout { flex-direction: column; }
+      .product-grid { grid-template-columns: 1fr; }
+      .sticky-cart-col { display: none; }
+      .mobile-cart-fixed {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        padding: 16px 5%;
+        box-shadow: 0 -4px 20px rgba(0,0,0,0.1);
+        z-index: 999;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+  

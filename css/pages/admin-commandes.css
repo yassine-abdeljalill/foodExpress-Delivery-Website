@@ -1,0 +1,87 @@
+
+    .admin-logo-sub {
+      color: #F97316;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: -24px;
+      margin-bottom: 24px;
+      display: block;
+    }
+    
+    .tab-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    
+    .tab-btn {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      font-size: 13px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 8px 18px;
+      border-radius: 20px;
+      border: 1.5px solid #E2E8F0;
+      background: #fff;
+      color: #64748B;
+      cursor: none;
+      transition: all 0.25s;
+    }
+    
+    .tab-btn.active, .tab-btn:hover {
+      background: #0D0D0D;
+      color: #fff;
+      border-color: #0D0D0D;
+    }
+    
+    .btn-view {
+      background: rgba(59, 130, 246, 0.1);
+      color: #3B82F6;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.5px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      border: none;
+      cursor: none;
+      transition: transform 0.2s, background-color 0.2s;
+    }
+    
+    .btn-view:hover {
+      transform: scale(1.05);
+      background: rgba(59, 130, 246, 0.2);
+    }
+
+    .modal-section-title {
+      font-family: 'Oswald', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--accent);
+      border-bottom: 1.5px solid #F1F5F9;
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+      margin-top: 18px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      font-size: 13px;
+    }
+    
+    .not-assigned {
+      font-style: italic;
+      color: #94A3B8;
+    }
+  

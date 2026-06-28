@@ -1,0 +1,149 @@
+
+    body {
+      background: var(--rich-dark);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      overflow: hidden;
+      position: relative;
+    }
+    .confirm-card {
+      max-width: 520px;
+      width: 90%;
+      border-radius: 24px;
+      background: var(--deep-dark);
+      border: 1px solid rgba(249,115,22,0.2);
+      padding: 48px;
+      text-align: center;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+      position: relative;
+      z-index: 10;
+    }
+
+    /* CSS Animated Checkmark */
+    .success-checkmark {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 24px;
+    }
+    .checkmark {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      display: block;
+      stroke-width: 2;
+      stroke: #22C55E;
+      stroke-miterlimit: 10;
+      box-shadow: inset 0px 0px 0px #22C55E;
+      animation: fill .4s ease-in-out .4s forwards, scale .3s ease-in-out .9s forwards;
+    }
+    .checkmark__circle {
+      stroke-dasharray: 166;
+      stroke-dashoffset: 166;
+      stroke-width: 2;
+      stroke-miterlimit: 10;
+      stroke: #22C55E;
+      fill: none;
+      animation: stroke .6s cubic-bezier(0.650, 0.000, 0.450, 1.000) forwards;
+    }
+    .checkmark__check {
+      transform-origin: 50% 50%;
+      stroke-dasharray: 48;
+      stroke-dashoffset: 48;
+      animation: stroke .3s cubic-bezier(0.650, 0.000, 0.450, 1.000) .8s forwards;
+    }
+    @keyframes stroke {
+      100% {
+        stroke-dashoffset: 0;
+      }
+    }
+    @keyframes fill {
+      100% {
+        box-shadow: inset 0px 0px 0px 40px rgba(34, 197, 94, 0.1);
+      }
+    }
+
+    .confirm-title {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 900;
+      font-size: 32px;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+    .confirm-subtitle {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 24px;
+    }
+    .order-id-badge {
+      display: inline-block;
+      background: rgba(249,115,22,0.15);
+      color: var(--accent);
+      border-radius: 20px;
+      padding: 8px 24px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      margin-bottom: 24px;
+    }
+    .delivery-time-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 16px;
+      margin-bottom: 24px;
+    }
+    .confirm-divider {
+      height: 1px;
+      background: rgba(255,255,255,0.1);
+      margin: 20px 0;
+    }
+    .items-list {
+      text-align: left;
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+    .item-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+    .total-row {
+      display: flex;
+      justify-content: space-between;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--accent);
+    }
+
+    /* CSS Confetti Effect */
+    .confetti {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background: var(--accent);
+      border-radius: 50%;
+      animation: floatConfetti 4s infinite linear;
+      opacity: 0.7;
+    }
+    .confetti.white {
+      background: #fff;
+    }
+    @keyframes floatConfetti {
+      0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-10vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+  

@@ -1,0 +1,93 @@
+
+    .admin-logo-sub {
+      color: #F97316;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: -24px;
+      margin-bottom: 24px;
+      display: block;
+    }
+    
+    .table-actions {
+      display: flex;
+      gap: 8px;
+    }
+    
+    .action-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      cursor: none;
+      transition: transform 0.2s, background-color 0.2s;
+    }
+    
+    .action-btn:hover {
+      transform: scale(1.1);
+    }
+    
+    .btn-view {
+      background: rgba(59, 130, 246, 0.1);
+      color: #3B82F6;
+    }
+    
+    .btn-view:hover {
+      background: rgba(59, 130, 246, 0.2);
+    }
+    
+    .btn-delete {
+      background: #FEF2F2;
+      color: #EF4444;
+    }
+    
+    .btn-delete:hover {
+      background: #FEE2E2;
+    }
+    
+    .search-bar-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    
+    .search-input-container {
+      position: relative;
+      flex: 1;
+      max-width: 320px;
+    }
+    
+    .search-input-container svg {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #94A3B8;
+    }
+    
+    .search-input-container input {
+      padding-left: 42px;
+    }
+
+    .client-avatar-lbl {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+    }
+  

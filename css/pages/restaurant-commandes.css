@@ -1,0 +1,52 @@
+
+    /* Expandable row styling */
+    .master-row {
+      cursor: none;
+    }
+    .details-row {
+      display: none;
+      background: #FFF7ED !important;
+    }
+    .details-row td {
+      padding: 20px 28px !important;
+    }
+    .details-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 32px;
+      font-size: 13px;
+    }
+    .detail-items-list {
+      flex: 2;
+    }
+    .detail-items-list ul {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0 0 0;
+    }
+    .detail-items-list li {
+      display: flex;
+      justify-content: space-between;
+      padding: 6px 0;
+      border-bottom: 1px dashed rgba(249,115,22,0.15);
+    }
+    .detail-delivery-info {
+      flex: 1;
+      border-left: 1.5px solid rgba(249,115,22,0.2);
+      padding-left: 24px;
+    }
+    .detail-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: flex-end;
+    }
+    
+    .chevron-icon {
+      transition: transform 0.3s ease;
+    }
+    .master-row.expanded .chevron-icon {
+      transform: rotate(180deg);
+    }
+  

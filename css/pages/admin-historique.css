@@ -1,0 +1,124 @@
+
+    .admin-logo-sub {
+      color: #F97316;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: -24px;
+      margin-bottom: 24px;
+      display: block;
+    }
+    
+    .filter-row {
+      background: #fff;
+      border-radius: 20px;
+      padding: 20px 24px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+      margin-bottom: 24px;
+      display: flex;
+      align-items: flex-end;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    
+    .filter-item {
+      flex: 1;
+      min-width: 160px;
+    }
+    
+    .print-btn-container {
+      margin-left: auto;
+    }
+
+    .print-header {
+      display: none;
+    }
+
+    /* Printer button styling */
+    .btn-print {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: #0D0D0D;
+      color: #fff;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: none;
+      transition: transform 0.2s, background-color 0.2s;
+    }
+
+    .btn-print:hover {
+      transform: scale(1.08);
+      background: var(--accent);
+    }
+
+    /* Print Specific Styles */
+    @media print {
+      body {
+        cursor: default;
+        background: #fff !important;
+        color: #000 !important;
+      }
+      
+      #cursor-dot, #cursor-glow, .sidebar, .dash-topbar, .filter-row, #toast-container {
+        display: none !important;
+      }
+      
+      .dashboard-layout {
+        display: block !important;
+      }
+      
+      .dashboard-main {
+        padding: 0 !important;
+        background: #fff !important;
+      }
+
+      .table-card {
+        box-shadow: none !important;
+        border: none !important;
+        border-radius: 0 !important;
+      }
+
+      table {
+        width: 100% !important;
+        border: 1px solid #000 !important;
+      }
+
+      thead tr {
+        background: #eee !important;
+      }
+
+      th, td {
+        border-bottom: 1px solid #ccc !important;
+        padding: 10px !important;
+        color: #000 !important;
+      }
+
+      /* Printable header */
+      .print-header {
+        display: block !important;
+        margin-bottom: 30px;
+        border-bottom: 2px solid #000;
+        padding-bottom: 10px;
+      }
+
+      .print-header h1 {
+        font-family: 'Oswald', sans-serif;
+        font-size: 28px;
+        font-weight: 800;
+        text-transform: uppercase;
+        color: #0D0D0D;
+      }
+      
+      .print-header p {
+        font-family: 'Inter', sans-serif;
+        font-size: 13px;
+        color: #666;
+        margin-top: 4px;
+      }
+    }
+  
