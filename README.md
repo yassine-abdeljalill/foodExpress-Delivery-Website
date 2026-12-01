@@ -4,9 +4,6 @@ full-stack, role-based food ordering platform built with PHP and MySQL.
 Supports four distinct roles — clients, restaurants, delivery drivers, and 
 administrators — each with their own dashboard and permissions.
 
-## Screenshots
-[Add 2-3 screenshots here: homepage, restaurant menu view, cart/checkout, admin dashboard]
-
 ## Features
 
 - **Client**: browse restaurants (filter by cuisine/rating), add to cart, 
