@@ -1,6 +1,6 @@
 # FoodExpress — Food Delivery Platform
 
-full-stack, role-based food ordering platform built with PHP and MySQL. 
+A full-stack, role-based food ordering platform built with PHP and MySQL. 
 Supports four distinct roles — clients, restaurants, delivery drivers, and 
 administrators — each with their own dashboard and permissions.
 
