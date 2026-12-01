@@ -41,3 +41,4 @@ This was built as a learning project. If I revisited it today, I'd:
 - Replace MD5 password hashing with `password_hash()` / bcrypt
 - Move from raw string interpolation to prepared statements throughout
 - Separate business logic from page rendering (currently procedural, no MVC layer)
+- Making it more real
